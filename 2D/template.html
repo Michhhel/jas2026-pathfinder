@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sans robinet, le seau d'eau pèse près d'une fois et demie plus lourd dans le budget des ménages · version interactive</title>
-<meta name="description" content="Côte d'Ivoire, EHCVM 2018/19 et 2021/22 (ANStat) : part du budget consacrée à l'eau par les ménages qui achètent leur eau et par les ménages raccordés au réseau. Filtres par année, milieu et région, carte des 33 régions.">
+<meta name="description" content="Côte d'Ivoire, EHCVM 2018 et EHCVM 2021 (ANStat) : part du budget consacrée à l'eau par les ménages qui achètent leur eau et par les ménages raccordés au réseau. Filtres par année, milieu et région, carte des 33 régions.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sans robinet, le seau d'eau pèse près d'une fois et demie plus lourd dans le budget des ménages">
-<meta property="og:description" content="Version interactive · JAS 2026 · EHCVM 2018/19 et 2021/22 (ANStat) · année, milieu, région, carte des 33 régions.">
+<meta property="og:description" content="Version interactive · JAS 2026 · EHCVM 2018 et EHCVM 2021 (ANStat) · année, milieu, région, carte des 33 régions.">
 <meta property="og:image" content="https://michhhel.github.io/jas2026-pathfinder/2D/apercu.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C16 2 6 14 6 20a10 10 0 0 0 20 0C26 14 16 2 16 2z' fill='%23F77F00'/%3E%3Cpath d='M11 21a5 5 0 0 0 5 5' stroke='%23fff' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -77,12 +77,15 @@ select{font:inherit;font-size:.88rem;padding:6px 8px;border-radius:8px;border:1p
 .lecture{margin:12px 0 0;background:var(--bg);border:1px solid var(--clair);border-left:4px solid var(--ink);border-radius:8px;padding:11px 14px;font-size:.92rem}
 .lecture b:first-child{font-weight:700}
 .effectifs{font-size:.76rem;color:var(--gris);margin:6px 0 0}
+.effectifs .alerte{color:var(--orange-t);font-weight:600}
 /* sections */
 section{margin-top:42px}
 h2{font-size:1.2rem;margin:0 0 4px;line-height:1.3;letter-spacing:-.005em;position:relative;padding-left:14px}
 h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--orange)}
 h2+.note{padding-left:14px}
 .note{font-size:.82rem;color:var(--gris);margin:0 0 10px}
+.source{font-size:.74rem;color:var(--gris);margin:6px 0 0}
+.source b{font-weight:700}
 @media (min-width:760px){.lede,.lecture,.note{text-align:justify;-webkit-hyphens:auto;hyphens:auto}}
 .panneau{background:var(--bg);border:1px solid var(--clair);border-radius:12px;padding:14px;box-shadow:var(--ombre)}
 .deux{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
@@ -157,7 +160,7 @@ a{color:var(--vert-t)}
 <h1>Sans robinet, le seau d'eau pèse près d'une fois et demie plus lourd dans le budget des ménages</h1>
 <div class="hero-grille">
 <div>
-<p class="lede">En 2021/22, près de <b>3,5 millions de personnes</b> (11,6 % de la population ivoirienne) vivent dans un ménage non raccordé qui achète son eau. Ces ménages dépensent, en valeur, autant pour l'eau que les raccordés, mais avec des moyens plus modestes : un budget inférieur d'un tiers. Le constat était déjà le même en 2018/19.</p>
+<p class="lede">En 2021, près de <b>3,5 millions de personnes</b> (11,6 % de la population ivoirienne) vivent dans un ménage non raccordé qui achète son eau. Ces ménages dépensent, en valeur, autant pour l'eau que les raccordés, mais avec des moyens plus modestes : un budget inférieur d'un tiers. Le constat était déjà le même en 2018.</p>
 <p class="astuce">Les filtres se combinent : choisissez une année, un milieu et une région, ou cliquez sur la carte. Chaque estimation est pondérée ; survolez une valeur pour voir son intervalle de confiance.</p>
 </div>
 <figure class="hero-illus" aria-hidden="true"><svg class="balance" viewBox="-2 0 104 58" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="55" rx="25" ry="1.5" fill="#e9edea"/><path d="M41.5 54.8L58.5 54.8L50 37.8Z" fill="#b3b8c1" stroke="#b3b8c1" stroke-width="2.2" stroke-linejoin="round"/><rect x="10.5" y="35.5" width="79" height="3" rx="1.5" fill="#b3b8c1" transform="rotate(-7 50 37)"/><circle cx="50" cy="37" r="2.5" fill="#999ea7"/><circle cx="50" cy="37" r="1" fill="#b3b8c1"/><rect x="11.38" y="37.43" width="1.8" height="4.2" rx="0.6" fill="#b3b8c1"/><rect x="-1.22" y="35.33" width="27" height="2.4" rx="1.2" fill="#999ea7"/><rect x="86.82" y="28.17" width="1.8" height="4.2" rx="0.6" fill="#b3b8c1"/><rect x="74.22" y="26.07" width="27" height="2.4" rx="1.2" fill="#999ea7"/><path d="M5.08 35.33L19.48 35.33L21.88 18.83L2.68 18.83Z" fill="#f7ae5d" stroke="#f7ae5d" stroke-width="1.1" stroke-linejoin="round"/><path d="M7.28 34.33L9.68 34.33L8.28 20.13L5.68 20.13Z" fill="#fccd97"/><path d="M23.47 16.09A11.3 7.5 0 0 0 1.09 16.09" fill="none" stroke="#d79a5d" stroke-width="0.97" stroke-linecap="butt"/><path d="M4.58 29.83H19.98" stroke="#d79a5d" stroke-width="0.48" stroke-linecap="round"/><path d="M3.78 24.33H20.78" stroke="#d79a5d" stroke-width="0.48" stroke-linecap="round"/><rect x="1.68" y="17.13" width="21.2" height="2.6" rx="1.3" fill="#d79a5d"/><ellipse cx="12.28" cy="17.33" rx="8.8" ry="1.3" fill="#82c7e8"/><path d="M14.08 4.02C14.43 4.81 15.33 5.64 15.33 6.83C15.33 7.52 14.77 8.08 14.08 8.08C13.4 8.08 12.83 7.52 12.83 6.83C12.83 5.64 13.73 4.81 14.08 4.02Z" fill="#82c7e8"/><path d="M8.68 8.71C8.94 9.27 9.58 9.88 9.58 10.73C9.58 11.23 9.18 11.63 8.68 11.63C8.19 11.63 7.78 11.23 7.78 10.73C7.78 9.88 8.43 9.27 8.68 8.71Z" fill="#82c7e8"/><rect x="89.72" y="23.47" width="7.5" height="2.6" rx="0.9" fill="#5eab8b"/><rect x="91.62" y="10.57" width="3.8" height="13.5" rx="1" fill="#5ec199"/><rect x="85.32" y="7.67" width="1.9" height="3.2" rx="0.6" fill="#5eab8b"/><rect x="78.92" y="10.47" width="16.4" height="4.6" rx="2.2" fill="#5ec199"/><rect x="78.92" y="12.87" width="4.4" height="6.6" rx="1.5" fill="#5ec199"/><rect x="79.82" y="18.87" width="2.6" height="1.6" rx="0.6" fill="#5eab8b"/><rect x="80.52" y="5.87" width="11.5" height="2.2" rx="1.1" fill="#5eab8b"/><rect x="80.92" y="11.37" width="12.4" height="1.1" rx="0.5" fill="#85d7b4"/><path d="M81.12 21.31C81.41 21.97 82.17 22.67 82.17 23.67C82.17 24.25 81.69 24.72 81.12 24.72C80.54 24.72 80.07 24.25 80.07 23.67C80.07 22.67 80.82 21.97 81.12 21.31Z" fill="#82c7e8"/></svg></figure>
@@ -174,6 +177,7 @@ a{color:var(--vert-t)}
 <div class="tuiles" id="tuiles"></div>
 <p class="lecture" id="lecture" aria-live="polite"></p>
 <p class="effectifs" id="effectifs"></p>
+<p class="source"><b>Source :</b> ANStat, <span class="src-an">EHCVM 2021</span> ; calculs de l'auteur.</p>
 
 <section aria-labelledby="t-carte">
   <h2 id="t-carte">Quelle part des habitants achète son eau ?</h2>
@@ -191,6 +195,7 @@ a{color:var(--vert-t)}
       <p class="note" style="margin-top:8px">Cliquez sur un en-tête pour trier, sur une ligne pour filtrer. Parts du budget consacrées à l'eau par les acheteurs et les raccordés ; écart en points de pourcentage, * significatif au seuil de 5 %. Intervalles de confiance au survol.</p>
     </div>
   </div>
+  <p class="source"><b>Source :</b> ANStat, <span class="src-an">EHCVM 2021</span> ; calculs de l'auteur. <b>Fond de carte :</b> geoBoundaries (CC BY 4.0), codes des régions de l'ANStat.</p>
 </section>
 
 <section aria-labelledby="t-niveau">
@@ -198,6 +203,7 @@ a{color:var(--vert-t)}
   <p class="note" id="n-niveau"></p>
   <div class="cle"><span style="--c:var(--orange)">ménages non raccordés qui achètent leur eau</span><span style="--c:var(--vert)">ménages raccordés au réseau</span></div>
   <div class="panneau graph" id="g-niveau"></div>
+  <p class="source"><b>Source :</b> ANStat, <span class="src-an">EHCVM 2021</span> ; calculs de l'auteur.</p>
 </section>
 
 <section>
@@ -207,12 +213,14 @@ a{color:var(--vert-t)}
       <p class="note"><b>Moyennes annuelles par ménage</b> ; traits fins : intervalle de confiance à 95 %.</p>
       <div class="panneau graph" id="g-budget"></div>
       <p class="note" id="n-budget" style="margin-top:8px"></p>
+      <p class="source"><b>Source :</b> ANStat, <span class="src-an">EHCVM 2021</span> ; calculs de l'auteur.</p>
     </div>
     <div>
-      <h2>Un écart qui persiste entre 2018/19 et 2021/22</h2>
+      <h2>Un écart qui persiste entre 2018 et 2021</h2>
       <p class="note">Part du budget consacrée à l'eau, même définition pour les deux enquêtes ; traits fins : intervalle de confiance à 95 %.</p>
       <div class="panneau graph" id="g-evol"></div>
       <p class="note" id="n-evol" style="margin-top:8px"></p>
+      <p class="source"><b>Source :</b> ANStat, EHCVM 2018 et EHCVM 2021 ; calculs de l'auteur.</p>
     </div>
   </div>
 </section>
@@ -225,6 +233,7 @@ a{color:var(--vert-t)}
     <div><label for="bud">Dépenses totales du ménage (FCFA par mois)</label><input type="number" id="bud" min="1" step="5000" value="190000" inputmode="numeric"></div>
     <div id="verdict" aria-live="polite"></div>
   </div>
+  <p class="source"><b>Source des repères :</b> ANStat, <span class="src-an">EHCVM 2021</span> ; calculs de l'auteur.</p>
 </section>
 
 <section aria-labelledby="t-meth">
@@ -232,11 +241,11 @@ a{color:var(--vert-t)}
   <details>
     <summary>Définitions et sources</summary>
     <ul>
-      <li><b>Source.</b> Enquêtes harmonisées sur les conditions de vie des ménages (EHCVM) 2021/22 (12 965 ménages, 1 081 grappes) et 2018/19 (12 992 ménages, 1 084 grappes), ANStat. Champ : ménages ordinaires.</li>
+      <li><b>Source.</b> ANStat, Enquête harmonisée sur les conditions de vie des ménages : EHCVM 2021 (12 965 ménages, 1 081 grappes) et EHCVM 2018 (12 992 ménages, 1 084 grappes) ; calculs de l'auteur. Champ : ménages ordinaires.</li>
       <li><b>Dépense d'approvisionnement en eau.</b> Facture d'eau courante annualisée selon sa périodicité (hebdomadaire × 52, mensuelle × 12, tous les deux mois × 6, trimestrielle × 4) et achats d'eau auprès de vendeurs ou d'autres ménages (montant des 30 derniers jours × 365/30). L'eau en bouteille est exclue, ce qui rend les deux enquêtes comparables.</li>
       <li><b>Budget.</b> Consommation annuelle totale du ménage (agrégat de consommation de l'EHCVM). Quintiles : cinq groupes de même effectif de population, du plus modeste au plus aisé, selon la consommation par personne.</li>
       <li><b>Groupes.</b> Acheteurs : ménages non branchés au réseau qui achètent leur eau. Raccordés : ménages branchés qui paient leur facture ; les ménages dont l'eau est comprise dans le loyer et les factures sans montant sont exclus du calcul des parts.</li>
-      <li><b>Factures sans périodicité.</b> En 2021/22, 804 ménages raccordés ont déclaré un montant sans en préciser la périodicité : l'agrégat officiel compte alors leur facture à zéro. Leur périodicité est imputée par imputation multiple (100 tirages) : un modèle logit multinomial, réestimé à chaque tirage sur un échantillon bootstrap des ménages dont la périodicité est connue, prédit la périodicité à partir du montant, de la consommation par personne, de la taille du ménage, du milieu, de l'achat d'eau et de la résidence à Abidjan. Ce modèle a été retenu par validation croisée : il prédit mieux les périodicités connues que le tirage parmi les ménages de même classe de montant et de même milieu. Les résultats sont combinés selon les règles de Rubin ; le tableau de sensibilité donne le rapport selon chaque traitement.</li>
+      <li><b>Factures sans périodicité.</b> Dans l'EHCVM 2021, 804 ménages raccordés ont déclaré un montant sans en préciser la périodicité : l'agrégat officiel compte alors leur facture à zéro. Leur périodicité est imputée par imputation multiple (100 tirages) : un modèle logit multinomial, réestimé à chaque tirage sur un échantillon bootstrap des ménages dont la périodicité est connue, prédit la périodicité à partir du montant, de la consommation par personne, de la taille du ménage, du milieu, de l'achat d'eau et de la résidence à Abidjan. Ce modèle a été retenu par validation croisée : il prédit mieux les périodicités connues que le tirage parmi les ménages de même classe de montant et de même milieu. Les résultats sont combinés selon les règles de Rubin ; le tableau de sensibilité donne le rapport selon chaque traitement.</li>
       <li><b>Seuil de 3 %.</b> Le PNUD recommande qu'aucun ménage ne consacre plus de 3 % de son revenu à ses besoins en eau (Rapport sur le développement humain 2006). Les institutions internationales retiennent des seuils compris entre 3 et 5 % (UNICEF et OMS, 2021). Le seuil est appliqué ici à la consommation totale.</li>
       <li><b>Temps de collecte.</b> Aller-retour vers la principale source d'eau de boisson en saison sèche, attente comprise ; zéro lorsque l'eau est disponible sur place.</li>
       <li><b>Carte.</b> Limites administratives geoBoundaries (Runfola et al., 2020, PLoS ONE ; licence CC BY 4.0) : 31 régions et 2 districts autonomes, appariés aux codes régionaux de l'EHCVM.</li>
@@ -246,14 +255,14 @@ a{color:var(--vert-t)}
     <summary>Précision et règles de diffusion</summary>
     <ul>
       <li>Estimations pondérées ; intervalles de confiance à 95 % par linéarisation, selon le plan de sondage (66 strates région × milieu, tirage par grappes).</li>
-      <li>Une valeur calculée sur moins de 30 ménages n'est pas diffusée (—). Une valeur dont le coefficient de variation dépasse 30 % est affichée en <i class="imp">italique</i> : elle est imprécise et doit être lue avec prudence.</li>
+      <li>Une valeur calculée sur moins de 10 ménages n'est pas diffusée (—). Une valeur calculée sur 10 à 29 ménages, ou dont le coefficient de variation dépasse 30 %, est affichée en <i class="imp">italique</i> : elle est imprécise et donne un ordre de grandeur ; son intervalle de confiance, au survol, en montre la marge.</li>
       <li>Les écarts entre acheteurs et raccordés sont testés au seuil de 5 %. Les évolutions entre enquêtes sont testées comme des écarts entre deux échantillons indépendants.</li>
       <li>Les écarts affichés sont calculés à partir des valeurs arrondies, pour que chacun puisse les refaire.</li>
-      <li>La population totale estimée passe de 25,5 millions (2018/19) à 29,8 millions (2021/22) : cet écart tient surtout au changement de base démographique entre les deux enquêtes. Comparez les pourcentages d'une année à l'autre, pas les effectifs.</li>
+      <li>La population totale estimée passe de 25,5 millions (EHCVM 2018) à 29,8 millions (EHCVM 2021) : cet écart tient surtout au changement de base démographique entre les deux enquêtes. Comparez les pourcentages d'une année à l'autre, pas les effectifs.</li>
     </ul>
   </details>
   <details>
-    <summary>Le résultat dépend-il des choix de calcul ? (2021/22, ensemble du pays)</summary>
+    <summary>Le résultat dépend-il des choix de calcul ? (EHCVM 2021, ensemble du pays)</summary>
     <div class="tab" style="max-height:none;margin-top:10px"><table id="sens"><thead><tr><th scope="col">Variante</th><th scope="col">Acheteurs</th><th scope="col">Raccordés</th><th scope="col">Rapport</th></tr></thead><tbody></tbody></table></div>
     <p class="note" style="margin-top:8px">Avec les traitements défendables, le rapport reste compris entre 1,3 et 1,5. Compter à zéro les 804 factures sans périodicité, comme le fait l'agrégat officiel, le gonflerait artificiellement à 1,9.</p>
   </details>
@@ -264,12 +273,12 @@ a{color:var(--vert-t)}
 </section>
 
 <footer>
-  <p>Équipe The_Dev_Way · Journée africaine de la statistique 2026 · Données : EHCVM 2018/19 et 2021/22 (ANStat) · Fond de carte : geoBoundaries (CC BY 4.0) · Mise à jour : <span id="maj"></span></p>
+  <p>Équipe The_Dev_Way · Journée africaine de la statistique 2026 · Source : ANStat, EHCVM 2018 et EHCVM 2021 ; calculs de l'auteur · Fond de carte : geoBoundaries (CC BY 4.0), codes des régions de l'ANStat · Mise à jour : <span id="maj"></span></p>
 </footer>
 </main>
 <script>
 const D=__DATA__;
-const ANS=[[2021,"2021/22"],[2018,"2018/19"]], MILS=[[0,"Ensemble"],[1,"Urbain"],[2,"Rural"]];
+const ANS=[[2021,"EHCVM 2021"],[2018,"EHCVM 2018"]], MILS=[[0,"Ensemble"],[1,"Urbain"],[2,"Rural"]];
 const CL=[[0,5,"--c1"],[5,10,"--c2"],[10,15,"--c3"],[15,20,"--c4"],[20,1e9,"--c5"]];
 const T975=1.9623; // quantile de Student (ddl > 1 000)
 const st={an:2021,mil:0,reg:0}; let survol=null;
@@ -286,14 +295,14 @@ const sg=(x,d)=>(rd(x,d)>0?"+":rd(x,d)<0?"−":"")+fm(Math.abs(x),d);
 const K=(an,mil,reg)=>`${an}|${mil}|${reg}`, R=(an,mil,reg)=>D.res[K(an,mil,reg)];
 const nomReg=c=>+c===0?"Côte d'Ivoire":D.regions[c].nom;
 const milTxt=m=>["ensemble des milieux","milieu urbain","milieu rural"][m];
-const anTxt=a=>a===2021?"2021/22":"2018/19";
+const anTxt=a=>a===2021?"EHCVM 2021":"EHCVM 2018";
 const ok=o=>!!o&&o.q!=="nd"&&o.e!=null&&isFinite(o.e);
 const se=o=>(o.hi-o.e)/T975;
 const ic=(o,d,u="")=>`IC à 95 % : ${fm(Math.max(0,o.lo),d)} à ${fm(o.hi,d)}${u}`;
 function val(o,d,u="",cls=""){
-  if(!ok(o)) return `<span class="nd" title="Moins de 30 ménages enquêtés : valeur non diffusée">—</span>`;
+  if(!ok(o)) return `<span class="nd" title="Moins de 10 ménages enquêtés : valeur non diffusée">—</span>`;
   const t=fm(o.e,d)+u;
-  if(o.q==="imprecis") return `<span class="imp ${cls}" title="Estimation imprécise (coefficient de variation supérieur à 30 %) ; ${ic(o,d,u)}">${t}</span>`;
+  if(o.q==="imprecis") return `<span class="imp ${cls}" title="Estimation imprécise (${o.n<30?"calculée sur "+o.n+" ménages enquêtés seulement":"coefficient de variation supérieur à 30 %"}) ; ${ic(o,d,u)}">${t}</span>`;
   return `<span class="${cls}" title="${ic(o,d,u)}">${t}</span>`;
 }
 function popTxt(){return st.reg?(st.mil?`de la population ${st.mil===1?"urbaine":"rurale"} de la région`:"de la population de la région"):(st.mil===1?"de la population urbaine":st.mil===2?"de la population rurale":"de la population ivoirienne")}
@@ -319,7 +328,7 @@ function tuiles(){
   let ec;
   if(ok(pA)&&ok(pR)&&e){const g=rd(rd(pA.e,2)-rd(pR.e,2),2);
     ec=`Écart : <b>${sg(g,2)} ${pt(g)} de pourcentage</b>`+(q?`, soit une charge <span title="Rapport des parts moyennes ; ${ic(q,2)}">${fm(q.e,2)} fois ${q.e>=1?"plus lourde":"moins lourde"}</span>`:"")+`<br>`+(e.sig?`<span class="badge sig">écart significatif</span>`:`<span class="badge ns">écart non significatif</span>`)}
-  else ec=`<span class="badge ns" title="Moins de 30 ménages dans l'un des deux groupes">comparaison non diffusée</span>`;
+  else ec=`<span class="badge ns" title="Moins de 10 ménages dans l'un des deux groupes">comparaison non diffusée</span>`;
   $("#tuiles").innerHTML=`
   <div class="tuile"><span class="gros oA ${r.pctA&&r.pctA.q==="imprecis"?"imp":""}">${personnes(r.persA_M)}</span><span class="petit">${persMot(r.persA_M)} vivent dans un ménage non raccordé qui achète son eau (${val(r.pctA,1," %")} ${popTxt()})</span>${ICO.personnes}</div>
   <div class="tuile duo"><span class="gros">${val(pA,2," %","oA")} <span class="sl">/</span> ${val(pR,2," %","vR")}</span><span class="petit">du budget consacré à l'eau (<span class="oA">acheteurs</span> / <span class="vR">raccordés</span>). ${ec}</span>${ICO.budget}</div>
@@ -331,10 +340,11 @@ function tuiles(){
     L=`<b>Lecture (${lieu}).</b> Un ménage non raccordé qui achète son eau y consacre en moyenne ${fm(a,2)} % de son budget, contre ${fm(b,2)} % pour un ménage raccordé`;
     if(e.sig) L+=g>0?` : ${fm(g,2)} ${pt(g)} de pourcentage de plus, soit une charge ${fm(q.e,2)} fois plus lourde (IC à 95 % : ${fm(q.lo,2)} à ${fm(q.hi,2)}).`:` : ${fm(-g,2)} ${pt(g)} de pourcentage de moins.`;
     else L+=`. L'écart (${sg(g,2)} ${pt(g)}) n'est pas significatif au seuil de 5 % : les données ne permettent pas de conclure à une différence ici.`;
-    if((pA.q==="imprecis")||(pR.q==="imprecis")) L+=" Certaines estimations sont imprécises (italique).";
-  } else L=`<b>Lecture (${lieu}).</b> Trop peu de ménages enquêtés dans l'un des deux groupes (moins de 30) pour les comparer.`;
+    if(Math.min(pA.n,pR.n)<30) L+=` <b>Prudence :</b> ces estimations reposent sur peu de ménages enquêtés (${fm(pA.n,0)} acheteurs, ${fm(pR.n,0)} raccordés) ; elles sont imprécises et donnent un ordre de grandeur.`;
+    else if((pA.q==="imprecis")||(pR.q==="imprecis")) L+=" Certaines estimations sont imprécises (italique).";
+  } else L=`<b>Lecture (${lieu}).</b> Trop peu de ménages enquêtés dans l'un des deux groupes (moins de 10) pour les comparer.`;
   $("#lecture").innerHTML=L;
-  $("#effectifs").innerHTML=`Ménages enquêtés dans cette sélection : ${fm(pA?pA.n:0,0)} <span class="oA">acheteurs</span>, ${fm(pR?pR.n:0,0)} <span class="vR">raccordés</span>.`+(st.an===2018?" Effectifs 2018/19 : bases démographiques différentes de 2021/22, comparez plutôt les pourcentages.":"");
+  $("#effectifs").innerHTML=`Ménages enquêtés dans cette sélection : ${fm(pA?pA.n:0,0)} <span class="oA">acheteurs</span>, ${fm(pR?pR.n:0,0)} <span class="vR">raccordés</span>.`+(pA&&pR&&Math.min(pA.n,pR.n)<30?` <span class="alerte">Moins de 30 ménages dans un groupe : estimations imprécises (en italique), à lire comme des ordres de grandeur.</span>`:"")+(st.an===2018?" Effectifs de l'EHCVM 2018 : bases démographiques différentes de l'EHCVM 2021, comparez plutôt les pourcentages.":"");
 }
 // ------------------------------------------------------------------ carte
 const geo=D.geo.features; let B=[1e9,-1e9,1e9,-1e9];
@@ -380,7 +390,7 @@ function fiche(){
   else h+=`<div class="txt">Valeur non diffusée (effectif insuffisant).</div>`;
   if(ok(r.partA)&&ok(r.partR)&&r.ecart_part){const g=rd(rd(r.partA.e,2)-rd(r.partR.e,2),2);
     h+=`<div class="ligne" style="margin-top:8px"><span class="txt">Part du budget consacrée à l'eau : <b>${val(r.partA,2," %","oA")}</b> pour les acheteurs, <b>${val(r.partR,2," %","vR")}</b> pour les raccordés (${sg(g,2)} pt, ${r.ecart_part.sig?"significatif":"non significatif"})</span></div>`}
-  else h+=`<div class="txt" style="margin-top:8px">Comparaison des parts non diffusée : moins de 30 ménages dans l'un des groupes.</div>`;
+  else h+=`<div class="txt" style="margin-top:8px">Comparaison des parts non diffusée : moins de 10 ménages dans l'un des groupes.</div>`;
   if(st.reg&&survol==null) h+=`<button class="lien" type="button" id="toutpays" style="padding-left:0">← Revenir à toute la Côte d'Ivoire</button>`;
   if(!st.reg&&survol==null) h+=`<div class="ic" style="margin-top:8px">Survolez ou touchez une région de la carte.</div>`;
   el.innerHTML=h; const b=$("#toutpays"); if(b) b.onclick=()=>{st.reg=0;maj()};
@@ -398,7 +408,7 @@ function tableau(){
   $("#tableau tbody").innerHTML=L.map(l=>`<tr data-c="${l.c}" class="${l.c===st.reg?"sel":""}" tabindex="0">
     <td>${l.nom}</td><td class="barre" style="--w:${l.pct==null?0:(100*l.pct/mx).toFixed(1)}%">${val(l.r.pctA,1," %")}</td>
     <td>${val(l.r.partA,2," %","oA")}</td><td>${val(l.r.partR,2," %","vR")}</td>
-    <td>${l.ec==null?"—":sg(l.ec,2)+(l.r.ecart_part.sig?" *":"")}</td></tr>`).join("");
+    <td${l.ec!=null&&l.r.ecart_part.imprecis?' class="imp"':""}>${l.ec==null?"—":sg(l.ec,2)+(l.r.ecart_part.sig?" *":"")}</td></tr>`).join("");
   $$("#tableau tbody tr").forEach(tr=>{const c=+tr.dataset.c;tr.onclick=()=>{st.reg=st.reg===c?0:c;survol=null;maj()};tr.onmouseenter=()=>{survol=c;fiche()};tr.onmouseleave=()=>{survol=null;fiche()};tr.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();tr.onclick()}}});
   $$("#tableau th").forEach(th=>{th.removeAttribute("aria-sort");if(th.dataset.k===tri.k)th.setAttribute("aria-sort",tri.s>0?"ascending":"descending");
     th.onclick=()=>{const k=th.dataset.k;tri.s=(tri.k===k)?-tri.s:(k==="nom"?1:-1);tri.k=k;tableau()}});
@@ -422,7 +432,7 @@ function niveau(){
         if(ok(o)){s+=`<rect x="${x0}" y="${yy}" width="${Math.max(1,X(o.e)-x0)}" height="${bh}" rx="4" fill="${css(c)}" opacity="${op}"/>`+
           `<line x1="${X(Math.max(0,o.lo))}" x2="${X(o.hi)}" y1="${yy+bh/2}" y2="${yy+bh/2}" stroke="${ink}" stroke-width="1.3" opacity=".7"/>`+
           `<text x="${X(o.hi)+7}" y="${yy+bh*0.7}" font-size="13" font-weight="700" fill="${css(ct)}" ${o.q==="imprecis"?'font-style="italic"':""}>${fm(o.e,2)} %</text>`}
-        else s+=`<text x="${x0+4}" y="${yy+bh*0.7}" font-size="12" fill="${gris}">non diffusé (moins de 30 ménages)</text>`});
+        else s+=`<text x="${x0+4}" y="${yy+bh*0.7}" font-size="12" fill="${gris}">non diffusé (moins de 10 ménages)</text>`});
       y+=2*(bh+8)+26});
     el.innerHTML=svg(W2,H2,s,"Comparaison de la région avec l'ensemble du pays");return}
   $("#t-niveau").textContent="Part du budget consacrée à l'eau, selon le niveau de vie";
@@ -477,7 +487,7 @@ function budget(){
   const e=r.ecart_dep, eb=r.ecart_bud, n=$("#n-budget");
   if(e&&eb&&ok(r.budA)&&ok(r.budR)){const pc=100*(1-r.budA.e/r.budR.e);
     n.innerHTML=`Écart de dépense : ${sg(rd(e.e,-2),0)} FCFA par an (IC à 95 % : ${sg(rd(e.lo,-2),0)} à ${sg(rd(e.hi,-2),0)}), ${e.sig?"<b>significatif</b>":"non significatif"}. Budget des acheteurs ${pc>=0?"inférieur":"supérieur"} de ${fm(Math.abs(pc),0)} % à celui des raccordés (${eb.sig?"écart significatif":"écart non significatif"})`+((!e.sig&&eb.sig&&pc>0)?" : la même dépense pèse donc plus lourd.":".")}
-  else n.textContent="Comparaison non diffusée : moins de 30 ménages dans l'un des deux groupes.";
+  else n.textContent="Comparaison non diffusée : moins de 10 ménages dans l'un des deux groupes.";
 }
 function evol(){
   const el=$("#g-evol"), a=R(2018,st.mil,st.reg), b=R(2021,st.mil,st.reg), ink=css("--ink"), gris=css("--gris"), clair=css("--clair");
@@ -485,7 +495,7 @@ function evol(){
   const vs=[a.partA,a.partR,b.partA,b.partR].filter(ok); const ymax=Math.max(2.5,...vs.map(o=>o.hi))*1.08;
   const Y=v=>mt+(H2-mt-mb)*(1-v/ymax), X=i=>i?x1:x0; let s="";
   for(let t=0;t<=Math.floor(ymax);t++) s+=`<line x1="${ml}" x2="${W2-8}" y1="${Y(t)}" y2="${Y(t)}" stroke="${clair}"/><text x="${ml-6}" y="${Y(t)+4}" font-size="12" text-anchor="end" fill="${gris}">${t} %</text>`;
-  s+=`<text x="${X(0)}" y="${H2-10}" font-size="13" text-anchor="middle" font-weight="${st.an===2018?800:500}" fill="${ink}">2018/19</text><text x="${X(1)}" y="${H2-10}" font-size="13" text-anchor="middle" font-weight="${st.an===2021?800:500}" fill="${ink}">2021/22</text>`;
+  s+=`<text x="${X(0)}" y="${H2-10}" font-size="13" text-anchor="middle" font-weight="${st.an===2018?800:500}" fill="${ink}">EHCVM 2018</text><text x="${X(1)}" y="${H2-10}" font-size="13" text-anchor="middle" font-weight="${st.an===2021?800:500}" fill="${ink}">EHCVM 2021</text>`;
   const lab=[];
   [["partA","--orange","--orange-t","acheteurs"],["partR","--vert","--vert-t","raccordés"]].forEach(([k,c,ct,l])=>{const o1=a[k],o2=b[k];
     if(ok(o1)&&ok(o2)) s+=`<line x1="${X(0)}" x2="${X(1)}" y1="${Y(o1.e)}" y2="${Y(o2.e)}" stroke="${css(c)}" stroke-width="3.2"/>`;
@@ -494,15 +504,15 @@ function evol(){
       lab.push([i,Y(o.e),`${fm(o.e,2)} %`,i?l:"",css(ct),o.q==="imprecis"])})});
   [0,1].forEach(i=>{const L=lab.filter(z=>z[0]===i).sort((p,q)=>p[1]-q[1]);if(L.length===2&&L[1][1]-L[0][1]<18){const m=(L[0][1]+L[1][1])/2;L[0][1]=m-9;L[1][1]=m+9}
     L.forEach(z=>s+=`<text x="${i?X(1)+16:X(0)-16}" y="${z[1]+5}" font-size="14" font-weight="800" text-anchor="${i?"start":"end"}" fill="${z[4]}" ${z[5]?'font-style="italic"':""}>${z[2]}${z[3]?`<tspan font-weight="600" font-size="12.5"> ${z[3]}</tspan>`:""}</text>`)});
-  el.innerHTML=svg(W2,H2,s,"Évolution de la part du budget consacrée à l'eau entre 2018/19 et 2021/22");
+  el.innerHTML=svg(W2,H2,s,"Évolution de la part du budget consacrée à l'eau entre l'EHCVM 2018 et l'EHCVM 2021");
   const n=$("#n-evol"), V=[];
   [["partA","les acheteurs"],["partR","les raccordés"]].forEach(([k,l])=>{const o1=a[k],o2=b[k];if(!ok(o1)||!ok(o2))return;
     const z=(o2.e-o1.e)/Math.sqrt(se(o1)**2+se(o2)**2); V.push([l,rd(rd(o2.e,2)-rd(o1.e,2),2),Math.abs(z)>1.96])});
   let t="";
-  if(V.length===2&&!V[0][2]&&!V[1][2]) t=`Entre 2018/19 et 2021/22, la part du budget consacrée à l'eau n'a varié de façon significative ni pour ${V[0][0]} (${sg(V[0][1],2)} pt) ni pour ${V[1][0]} (${sg(V[1][1],2)} pt). `;
-  else if(V.length) t="Entre 2018/19 et 2021/22 : "+V.map(v=>`${v[0]} ${sg(v[1],2)} pt (${v[2]?"<b>variation significative</b>":"variation non significative"})`).join(" ; ")+". ";
+  if(V.length===2&&!V[0][2]&&!V[1][2]) t=`Entre 2018 et 2021, la part du budget consacrée à l'eau n'a varié de façon significative ni pour ${V[0][0]} (${sg(V[0][1],2)} pt) ni pour ${V[1][0]} (${sg(V[1][1],2)} pt). `;
+  else if(V.length) t="Entre 2018 et 2021 : "+V.map(v=>`${v[0]} ${sg(v[1],2)} pt (${v[2]?"<b>variation significative</b>":"variation non significative"})`).join(" ; ")+". ";
   const ra=a.rapport, rb=b.rapport;
-  n.innerHTML=t+`Rapport <span class="oA">acheteurs</span> / <span class="vR">raccordés</span> : ${ra?fm(ra.e,2):"—"} en 2018/19, ${rb?fm(rb.e,2):"—"} en 2021/22. Population concernée : ${val(a.pctA,1," %")} puis ${val(b.pctA,1," %")}.`;
+  n.innerHTML=t+`Rapport <span class="oA">acheteurs</span> / <span class="vR">raccordés</span> : ${ra?fm(ra.e,2):"—"} en 2018, ${rb?fm(rb.e,2):"—"} en 2021. Population concernée : ${val(a.pctA,1," %")} puis ${val(b.pctA,1," %")}.`;
 }
 // ------------------------------------------------------------------ calcul
 function calc(){
@@ -520,7 +530,7 @@ $("#csv").onclick=()=>{
   const lib={pctA:"population concernée (%)",partA:"part du budget, acheteurs (%)",partR:"part du budget, raccordés (%)",depA:"dépense en eau, acheteurs (FCFA/an)",depR:"dépense en eau, raccordés (FCFA/an)",
     budA:"budget, acheteurs (FCFA/an)",budR:"budget, raccordés (FCFA/an)",sup3A:"plus de 3 % du budget, acheteurs (%)",sup3R:"plus de 3 % du budget, raccordés (%)",tempsA:"temps de collecte, acheteurs (min)",tempsR:"temps de collecte, raccordés (min)"};
   const f=x=>x==null?"":String(x).replace(".",","); const l=["annee;milieu;region;indicateur;estimation;ic95_bas;ic95_haut;menages_enquetes;qualite"];
-  for(const k in D.res){const [an,m,rg]=k.split("|"),r=D.res[k],pre=[an==="2021"?"2021/22":"2018/19",["Ensemble","Urbain","Rural"][m],nomReg(rg)];
+  for(const k in D.res){const [an,m,rg]=k.split("|"),r=D.res[k],pre=[an==="2021"?"EHCVM 2021":"EHCVM 2018",["Ensemble","Urbain","Rural"][m],nomReg(rg)];
     for(const i in lib){const o=r[i];if(!o)continue;const nd=o.q==="nd";l.push([...pre,lib[i],nd?"":f(o.e),nd?"":f(o.lo),nd?"":f(o.hi),o.n,o.q==="nd"?"non diffusé":o.q==="imprecis"?"imprécis":"ok"].join(";"))}
     if(r.persA_M!=null) l.push([...pre,"personnes concernées (millions)",f(r.persA_M),"","","",""].join(";"));
     for(const [i,t] of [["ecart_part","écart de part acheteurs - raccordés (points)"],["rapport","rapport des parts acheteurs / raccordés"]]) if(r[i]) l.push([...pre,t,f(r[i].e),f(r[i].lo),f(r[i].hi),"",r[i].sig?"significatif":"non significatif"].join(";"))}
@@ -533,6 +543,7 @@ function maj(){
   $$("#f-mil button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===st.mil));
   sel.value=st.reg;
   $("#contexte").innerHTML=`Vous regardez : <b>${nomReg(st.reg)}</b> · <b>${milTxt(st.mil)}</b> · <b>${anTxt(st.an)}</b>`;
+  $$(".src-an").forEach(e=>e.textContent=anTxt(st.an));
   tuiles();carte();fiche();tableau();niveau();budget();evol();calc();
   try{history.replaceState(null,"",`#an=${st.an}&mil=${st.mil}&reg=${st.reg}`)}catch(e){}
 }

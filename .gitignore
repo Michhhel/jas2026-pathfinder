@@ -1,0 +1,9 @@
+# Données transmises par l'ANStat à titre personnel et confidentiel (JAS 2026) : ne jamais publier
+*CLASSEUR_DONNEES*
+*FONDS_DE_CARTE*
+NOTE_TECHNIQUE_*
+retours_mails/
+# Microdonnées et bases dérivées
+*.dta
+*.pkl
+__pycache__/
